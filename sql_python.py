@@ -111,7 +111,11 @@ print(df.loc[df["quantidade"].idxmax()])
 
 import os
 
-if os.path.exists("banco.db"):
-    os.remove("banco.db")
+erase = int(input("digite 1 para apagar banco de dados))
 
-print("Banco apagado.")
+if erase == 1:
+
+    if os.path.exists("database.db"):
+        os.remove("database.db")
+
+    print("Banco apagado.")
